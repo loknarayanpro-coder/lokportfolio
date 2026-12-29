@@ -234,9 +234,13 @@ export function App() {
       <header className="pointer-events-none fixed inset-x-0 top-0 z-40 flex items-center justify-between px-5 py-4 md:px-7 md:py-5">
         <a
           href="#top"
-          className="pointer-events-auto glass-pill inline-flex items-center gap-2 rounded-full px-3.5 py-2 font-display text-[11px] font-bold uppercase tracking-[0.14em] transition hover:text-[#ff295e]"
+          className="pointer-events-auto glass-pill inline-flex items-center gap-2 rounded-full py-1.5 pr-3.5 pl-1.5 font-display text-[11px] font-bold uppercase tracking-[0.14em] transition hover:text-[#ff295e]"
         >
-          <span className="h-2 w-2 rounded-full bg-[#ff295e]" />
+          <img
+            src="/favicon.svg"
+            alt="LN Logo"
+            className="h-6 w-6 rounded-full"
+          />
           <span>{PROFILE.shortName}</span>
         </a>
 
