@@ -311,6 +311,15 @@ export function App() {
               >
                 View Archive ({DESIGN_WORKS.length + CERTIFICATES.length})
               </a>
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+                download="M_Lok_Narayan_Resume.pdf"
+                className="rounded-full border border-[var(--border)] bg-[var(--bg)]/85 px-6 py-2.5 font-display text-[11px] font-bold uppercase tracking-[0.16em] backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#ff295e] hover:text-[#ff295e]"
+              >
+                Resume ↓
+              </a>
             </div>
           </div>
 
@@ -622,6 +631,15 @@ export function App() {
               className="rounded-full border border-[var(--border)] px-6 py-3 font-display text-xs font-bold uppercase tracking-[0.16em] transition hover:border-[#ff295e] hover:text-[#ff295e]"
             >
               WhatsApp {PROFILE.phone}
+            </a>
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+              download="M_Lok_Narayan_Resume.pdf"
+              className="rounded-full border border-[var(--border)] px-6 py-3 font-display text-xs font-bold uppercase tracking-[0.16em] transition hover:border-[#ff295e] hover:text-[#ff295e]"
+            >
+              Download Resume ↓
             </a>
           </div>
 
